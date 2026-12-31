@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShopEase online shopping practice website">
+    <title>ShopEase - Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <header>
+        <h1>ShopEase</h1>
+        <p>Your favourite shopping destination</p>
+    </header>
+
+    <main class="container" id="main-content">
+
+        <section aria-labelledby="products-heading">
+            <h2 id="products-heading">Our Products</h2>
+            <div id="products-container"></div>
+        </section>
+
+        <section aria-labelledby="cart-heading">
+            <h2 id="cart-heading">Shopping Cart</h2>
+
+            <div id="cart-items" aria-live="polite"></div>
+
+            <div id="cart-summary">
+                <h3>Cart Summary</h3>
+                <p>Subtotal: ₹<span id="subtotal">0.00</span></p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
